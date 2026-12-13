@@ -3,7 +3,7 @@
 
 package:
   name: r-gglasso
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 567bed6551c696fc5a04927c5d3180d9eca68a5bb00bc633bc8b2796bd5d3bec
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
